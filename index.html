@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Yudong Fan, M.Sc. graduate from Nanyang Technological University. Seeking Ph.D. opportunities for Fall 2027. Research interests: loco-manipulation and whole-body intelligence. Background in behavior foundation models, world models, robot dynamics, and reinforcement learning.">
+  <meta name="description" content="Yudong Fan is an algorithm engineer at Light Origins working on humanoid loco-manipulation and whole-body motion tracking. Seeking Ph.D. opportunities for Fall 2027.">
   <meta property="og:title" content="Yudong Fan | Personal Website">
-  <meta property="og:description" content="M.Sc. graduate from Nanyang Technological University. Seeking Ph.D. opportunities for Fall 2027. Research in loco-manipulation and whole-body intelligence, with a background in behavior foundation models, world models, and robot dynamics.">
+  <meta property="og:description" content="Algorithm engineer at Light Origins and NTU graduate working on humanoid loco-manipulation. Research, hardware demonstrations, and publications.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lastchallenger.github.io/">
   <meta property="og:image" content="https://lastchallenger.github.io/assets/cat.jpg">
@@ -28,8 +28,8 @@
       <img class="avatar" src="assets/cat.jpg" alt="My tabby cat, standing in for my profile photo" width="1702" height="1276" fetchpriority="high">
       <div class="profile-copy">
         <h1>Yudong Fan <span lang="zh-CN">范煜冬</span></h1>
-        <p class="profile-bio">M.Sc. graduate, Nanyang Technological University<br>Seeking Ph.D. · Fall 2027</p>
-        <p class="profile-interests">Loco-manipulation<br>Whole-body intelligence</p>
+        <p class="profile-bio">Algorithm Engineer, Light Origins<br>Seeking Ph.D. · Fall 2027</p>
+        <p class="profile-interests">Humanoid loco-manipulation<br>Whole-body motion tracking</p>
         <p class="profile-links"><a href="mailto:fanyudong2002@163.com">Email</a></p>
       </div>
     </aside>
@@ -39,17 +39,22 @@
         <h2 id="about-heading">About me</h2>
         <p>I received my <strong>M.Sc. in Computer Control &amp; Automation</strong> from <a href="https://www.ntu.edu.sg/" target="_blank" rel="noopener">Nanyang Technological University</a> in July 2026, and my B.Eng. from Central South University in 2023.</p>
         <p class="phd-note"><strong>I am seeking Ph.D. opportunities for Fall 2027.</strong></p>
-        <p>My background is in <strong>behavior foundation models</strong>, <strong>world models</strong>, <strong>robot dynamics</strong>, and reinforcement learning. My research interests are <strong>loco-manipulation</strong> and <strong>whole-body intelligence</strong>.</p>
+        <p>I work on whole-body control for humanoid robots. For my Ph.D., I want to explore how an autoregressive model can generate motion codes as a robot moves, so it can adjust its steps and its reach as new observations arrive.</p>
         <p>Contact: <a href="mailto:fanyudong2002@163.com">fanyudong2002@163.com</a>.</p>
-        <div class="internships" aria-labelledby="internships-heading">
-          <h3 id="internships-heading">Past Research Internships</h3>
+        <div class="internships" aria-labelledby="experience-heading">
+          <h3 id="experience-heading">Research experience</h3>
           <dl>
             <div>
-              <dt>Mondo Robotics</dt>
+              <dt>Light Origins · Algorithm Engineer · Sep 2026–present</dt>
+              <dd>I develop a diffusion-based motion planner and a whole-body tracker for humanoid loco-manipulation. I am currently testing them together on hardware.</dd>
+              <dd>For a language-guided demo, I independently implemented a collaborator’s idea. I generated training data with an expert policy in simulation and deployed MotionWAM for low-level control. The instruction was to walk to a bed and pick up an apple with the right hand. <a href="https://www.xiaohongshu.com/explore/6afc812a000000002a028d6d?xsec_token=AB68T5TWUUXrrhUgdcWSX64SgG9jbyjHjnAbZMRyYsOsU=&amp;xsec_source=pc_search&amp;source=web_explore_feed" target="_blank" rel="noopener">Watch the MotionWAM demo</a>.</dd>
+            </div>
+            <div>
+              <dt>Mondo Robotics · Humanoid Motion Control Intern · Feb–Sep 2026</dt>
               <dd>I worked on locomotion, behavior foundation models (BFMs), and AMP across different humanoid embodiments, covering policy training, motion imitation, and sim-to-real tuning and deployment. I also built teleoperation data-collection workflows, improved wrist tracking, generated ALIP stair motions, and assisted with MPPI trajectory optimization.</dd>
             </div>
             <div>
-              <dt>Shanghai Qi Zhi Institute</dt>
+              <dt>Shanghai Qi Zhi Institute · Humanoid Motion Control Intern · Jun 2025–Feb 2026</dt>
               <dd>I worked on dynamics-informed reinforcement learning for humanoid control, including full-order and centroidal dynamics, MuJoCo sim-to-sim validation, and policy deployment on Unitree G1. I also worked on LiDAR point-cloud preprocessing, elevation mapping, and sim-to-real experiments for terrain-aware locomotion.</dd>
             </div>
           </dl>
@@ -64,7 +69,7 @@
           <h3>BOLT: From Motion Tracking to Blind Whole-Body Interaction</h3>
           <p class="authors"><strong>Yudong Fan</strong>, Yizhao Li, Zifan Wang, Teli Ma, et al.</p>
           <p class="venue">Submitted to ICRA 2027</p>
-          <p class="description">Learning whole-body interaction from paired human–robot–support data, with motion commands and proprioception at deployment.</p>
+          <p class="description">I developed a method to reconstruct human motion commands from robot trajectories and support geometry while preserving contact timing. The trained policy uses only motion commands and proprioception. With a held-out recording of level walking as its command, it climbed stairs in 80 of 90 simulation trials across three stair heights. On hardware, I demonstrated sitting down, standing up, and climbing stairs.</p>
           <p class="paper-links"><a href="assets/BOLT.pdf" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://anonymous.4open.science/w/BOLT-2146/index.html" target="_blank" rel="noopener">Project page</a></p>
           </div>
         </article>
