@@ -46,16 +46,16 @@
           <dl>
             <div>
               <dt>Light Origins · Algorithm Engineer · Sep 2026–present</dt>
-              <dd>I develop a diffusion-based motion planner and a whole-body tracker for humanoid loco-manipulation. I am currently testing them together on hardware.</dd>
-              <dd>For a language-guided demo, I independently implemented a collaborator’s idea. I generated training data with an expert policy in simulation and deployed MotionWAM for low-level control. The instruction was to walk to a bed and pick up an apple with the right hand. <a href="https://www.xiaohongshu.com/explore/6afc812a000000002a028d6d?xsec_token=AB68T5TWUUXrrhUgdcWSX64SgG9jbyjHjnAbZMRyYsOsU=&amp;xsec_source=pc_search&amp;source=web_explore_feed" target="_blank" rel="noopener">Watch the MotionWAM demo</a>.</dd>
+              <dd>I develop and test a diffusion-based motion planner and a whole-body tracker on humanoid robots. In <a href="#poinsot">POINSOT</a>, we used targets for the pelvis, palms and ankles to coordinate walking and reaching on a Unitree G1.</dd>
+              <dd>For a <a href="https://www.xiaohongshu.com/explore/6afc812a000000002a028d6d?xsec_token=AB68T5TWUUXrrhUgdcWSX64SgG9jbyjHjnAbZMRyYsOsU=&amp;xsec_source=pc_search&amp;source=web_explore_feed" target="_blank" rel="noopener">language-guided grasping demo</a>, I generated training data with an expert policy in simulation and deployed MotionWAM for low-level control. I also contributed to <a href="#lightmanip-0">LightManip-0</a> and <a href="#uda">UDA</a>.</dd>
             </div>
             <div>
               <dt>Mondo Robotics · Humanoid Motion Control Intern · Feb–Sep 2026</dt>
-              <dd>I worked on locomotion, behavior foundation models (BFMs), and AMP across different humanoid embodiments, covering policy training, motion imitation, and sim-to-real tuning and deployment. I also built teleoperation data-collection workflows, improved wrist tracking, generated ALIP stair motions, and assisted with MPPI trajectory optimization.</dd>
+              <dd>I trained and deployed motion imitation policies on several humanoid platforms. I built the teleoperation pipeline for <a href="#motionwam">MotionWAM</a> and improved wrist tracking. For <a href="#pbfm">Perceptive BFM</a>, I generated stair-climbing motions with an ALIP model and helped optimize trajectories with MPPI.</dd>
             </div>
             <div>
               <dt>Shanghai Qi Zhi Institute · Humanoid Motion Control Intern · Jun 2025–Feb 2026</dt>
-              <dd>I worked on dynamics-informed reinforcement learning for humanoid control, including full-order and centroidal dynamics, MuJoCo sim-to-sim validation, and policy deployment on Unitree G1. I also worked on LiDAR point-cloud preprocessing, elevation mapping, and sim-to-real experiments for terrain-aware locomotion.</dd>
+              <dd>I studied how full-order and centroidal dynamics can guide reinforcement learning for humanoid walking. I validated policies in MuJoCo and deployed them on a Unitree G1. For terrain-aware locomotion, I processed LiDAR scans to build elevation maps.</dd>
             </div>
           </dl>
         </div>
@@ -70,7 +70,7 @@
           <div>
             <h3>POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation</h3>
             <p class="authors">Hongming Chen*, <strong>Yudong Fan*</strong>, Qize Yu*, et al. <span class="author-note">* Equal contribution</span></p>
-            <p class="venue"><time datetime="2026-12-26">Dec 26, 2026</time> · arXiv preprint</p>
+            <p class="venue"><time datetime="2026-12">Dec 2026</time> · arXiv preprint</p>
             <p class="description">We fine-tuned a vision-language-action model entirely in simulation to predict targets for the pelvis, both palms and both ankles. With one policy, a Unitree G1 climbed stairs to grasp an apple, picked up objects from the floor and pressed a button to open a door.</p>
             <p class="paper-links"><a href="https://arxiv.org/abs/2612.42774" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://xiaodao-chen.github.io/poinsot/" target="_blank" rel="noopener">Project page</a><span aria-hidden="true"> / </span><a href="https://xiaodao-chen.github.io/poinsot/#real" target="_blank" rel="noopener">Real-robot demos</a></p>
           </div>
@@ -82,7 +82,7 @@
           <div>
             <h3>LightManip-0: The Shape of Physical Intelligence</h3>
             <p class="authors">Light Origins Team, including <strong>Yudong Fan</strong></p>
-            <p class="venue"><time datetime="2026-12-24">Dec 24, 2026</time> · Technical report</p>
+            <p class="venue"><time datetime="2026-12">Dec 2026</time> · Technical report</p>
             <p class="description">LightManip-0 turns an instruction into a plan grounded in the camera view. The model interleaves planning and action tokens in one sequence, updating the plan as the task changes.</p>
             <p class="paper-links"><a href="https://www.lightorigins.com/en/blog/lightmanip-0" target="_blank" rel="noopener">Report and demos</a><span aria-hidden="true"> / </span><a href="https://www.lightorigins.com/en/blog/lightmanip-0#authors" target="_blank" rel="noopener">All authors</a></p>
           </div>
@@ -94,7 +94,7 @@
           <div>
             <h3>UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation</h3>
             <p class="authors">Zehui Zhao*, Jiajun Hu*, Hongxi Wang, <strong>Yudong Fan</strong>, et al. <span class="author-note">* Equal contribution</span></p>
-            <p class="venue"><time datetime="2026-12-21">Dec 21, 2026</time> · arXiv preprint</p>
+            <p class="venue"><time datetime="2026-12">Dec 2026</time> · arXiv preprint</p>
             <p class="description">UDA recovers the commands a humanoid controller needs to reproduce a demonstrated motion in a single simulation rollout. This lets us reuse demonstrations when the underlying controller changes.</p>
             <p class="paper-links"><a href="https://arxiv.org/abs/2612.34636" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://arxiv.org/html/2612.34636v1#S3" target="_blank" rel="noopener">Method</a></p>
           </div>
