@@ -63,24 +63,50 @@
 
       <section id="publications" aria-labelledby="publications-heading">
         <h2 id="publications-heading">Publications</h2>
+        <article class="publication with-image" id="poinsot">
+          <figure class="publication-figure">
+            <a href="https://xiaodao-chen.github.io/poinsot/#real" target="_blank" rel="noopener"><img src="assets/poinsot.jpg" alt="Watch a Unitree G1 approach a door and press the button to open it" width="1600" height="900" loading="lazy"></a>
+          </figure>
+          <div>
+            <h3>POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation</h3>
+            <p class="authors">Hongming Chen*, <strong>Yudong Fan*</strong>, Qize Yu*, et al. <span class="author-note">* Equal contribution</span></p>
+            <p class="venue"><time datetime="2026-12-26">Dec 26, 2026</time> · arXiv preprint</p>
+            <p class="description">We fine-tuned a vision-language-action model entirely in simulation to predict targets for the pelvis, both palms and both ankles. With one policy, a Unitree G1 climbed stairs to grasp an apple, picked up objects from the floor and pressed a button to open a door.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2612.42774" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://xiaodao-chen.github.io/poinsot/" target="_blank" rel="noopener">Project page</a><span aria-hidden="true"> / </span><a href="https://xiaodao-chen.github.io/poinsot/#real" target="_blank" rel="noopener">Real-robot demos</a></p>
+          </div>
+        </article>
+        <article class="publication with-image" id="lightmanip-0">
+          <figure class="publication-figure">
+            <a href="https://www.lightorigins.com/en/blog/lightmanip-0" target="_blank" rel="noopener"><img src="assets/lightmanip-0.jpg" alt="LightManip-0 controls two robot arms manipulating a shared object" width="1920" height="1080" loading="lazy"></a>
+          </figure>
+          <div>
+            <h3>LightManip-0: The Shape of Physical Intelligence</h3>
+            <p class="authors">Light Origins Team, including <strong>Yudong Fan</strong></p>
+            <p class="venue"><time datetime="2026-12-24">Dec 24, 2026</time> · Technical report</p>
+            <p class="description">LightManip-0 turns an instruction into a plan grounded in the camera view. The model interleaves planning and action tokens in one sequence, updating the plan as the task changes.</p>
+            <p class="paper-links"><a href="https://www.lightorigins.com/en/blog/lightmanip-0" target="_blank" rel="noopener">Report and demos</a><span aria-hidden="true"> / </span><a href="https://www.lightorigins.com/en/blog/lightmanip-0#authors" target="_blank" rel="noopener">All authors</a></p>
+          </div>
+        </article>
+        <article class="publication with-image" id="uda">
+          <figure class="publication-figure">
+            <a href="assets/uda.png" target="_blank" rel="noopener"><img src="assets/uda.png" alt="How UDA converts demonstrated motions into commands for a humanoid controller" width="1206" height="426" loading="lazy"></a>
+          </figure>
+          <div>
+            <h3>UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation</h3>
+            <p class="authors">Zehui Zhao*, Jiajun Hu*, Hongxi Wang, <strong>Yudong Fan</strong>, et al. <span class="author-note">* Equal contribution</span></p>
+            <p class="venue"><time datetime="2026-12-21">Dec 21, 2026</time> · arXiv preprint</p>
+            <p class="description">UDA recovers the commands a humanoid controller needs to reproduce a demonstrated motion in a single simulation rollout. This lets us reuse demonstrations when the underlying controller changes.</p>
+            <p class="paper-links"><a href="https://arxiv.org/abs/2612.34636" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://arxiv.org/html/2612.34636v1#S3" target="_blank" rel="noopener">Method</a></p>
+          </div>
+        </article>
         <article class="publication with-image" id="bolt">
           <figure class="publication-figure"><img src="assets/bolt-hardware.jpg" alt="BOLT: a humanoid climbs stairs while the human demonstrator walks on flat ground" width="1920" height="1080" loading="lazy"></figure>
           <div>
           <h3>BOLT: From Motion Tracking to Blind Whole-Body Interaction</h3>
           <p class="authors"><strong>Yudong Fan</strong>, Yizhao Li, Zifan Wang, Teli Ma, et al.</p>
-          <p class="venue">Submitted to ICRA 2027</p>
+          <p class="venue"><time datetime="2026-10">Oct 2026</time> · Submitted to ICRA 2027</p>
           <p class="description">I developed a method to reconstruct human motion commands from robot trajectories and support geometry while preserving contact timing. The trained policy uses only motion commands and proprioception. With a held-out recording of level walking as its command, it climbed stairs in 80 of 90 simulation trials across three stair heights. On hardware, I demonstrated sitting down, standing up, and climbing stairs.</p>
           <p class="paper-links"><a href="assets/BOLT.pdf" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://anonymous.4open.science/w/BOLT-2146/index.html" target="_blank" rel="noopener">Project page</a></p>
-          </div>
-        </article>
-        <article class="publication with-image" id="pbfm">
-          <figure class="publication-figure"><img src="assets/pbfm-hardware.jpg" alt="PBFM: a humanoid steps across wooden platforms and stairs in a hardware experiment" width="1280" height="720" loading="lazy"></figure>
-          <div>
-          <h3>Perceptive Behavior Foundation Model: Adapting Human Motion Priors to Robot-Centric Terrain</h3>
-          <p class="authors">Zifan Wang, Yizhao Li, Teli Ma, Qiang Zhang, <strong>Yudong Fan</strong>, Hao Xu, Shuo Yang, Junwei Liang</p>
-          <p class="venue">CoRL 2026 · RSS 2026 WCBM Workshop</p>
-          <p class="description">Terrain-aware humanoid motion tracking. I worked on ALIP stair-motion generation, assisted with MPPI trajectory optimization, and supported hardware deployment.</p>
-          <p class="paper-links"><a href="https://arxiv.org/abs/2606.08059" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://acodedog.github.io/perceptive-bfm/" target="_blank" rel="noopener">Project page</a><span aria-hidden="true"> / </span><a href="https://github.com/Mondo-Robotics/PMT" target="_blank" rel="noopener">Code</a></p>
           </div>
         </article>
         <article class="publication with-image" id="motionwam">
@@ -88,9 +114,19 @@
           <div>
           <h3>MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation</h3>
           <p class="authors">Jia Zheng, Teli Ma, <strong>Yudong Fan</strong>, Zifan Wang, Shuo Yang, Junwei Liang</p>
-          <p class="venue">Submitted to ICRA 2027</p>
+          <p class="venue"><time datetime="2026-06-08">Jun 8, 2026</time> · Submitted to ICRA 2027</p>
           <p class="description">Real-time humanoid loco-manipulation from a single egocentric camera. I built the teleoperation data-collection framework, deployed tasks on an RTX 4090, and contributed to architecture and inference discussions.</p>
           <p class="paper-links"><a href="https://arxiv.org/abs/2606.09215" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://dit4dit.github.io/MotionWAM/" target="_blank" rel="noopener">Project page</a></p>
+          </div>
+        </article>
+        <article class="publication with-image" id="pbfm">
+          <figure class="publication-figure"><img src="assets/pbfm-hardware.jpg" alt="PBFM: a humanoid steps across wooden platforms and stairs in a hardware experiment" width="1280" height="720" loading="lazy"></figure>
+          <div>
+          <h3>Perceptive Behavior Foundation Model: Adapting Human Motion Priors to Robot-Centric Terrain</h3>
+          <p class="authors">Zifan Wang, Yizhao Li, Teli Ma, Qiang Zhang, <strong>Yudong Fan</strong>, Hao Xu, Shuo Yang, Junwei Liang</p>
+          <p class="venue"><time datetime="2026-06-06">Jun 6, 2026</time> · CoRL 2026 · RSS 2026 WCBM Workshop</p>
+          <p class="description">Terrain-aware humanoid motion tracking. I worked on ALIP stair-motion generation, assisted with MPPI trajectory optimization, and supported hardware deployment.</p>
+          <p class="paper-links"><a href="https://arxiv.org/abs/2606.08059" target="_blank" rel="noopener">Paper</a><span aria-hidden="true"> / </span><a href="https://acodedog.github.io/perceptive-bfm/" target="_blank" rel="noopener">Project page</a><span aria-hidden="true"> / </span><a href="https://github.com/Mondo-Robotics/PMT" target="_blank" rel="noopener">Code</a></p>
           </div>
         </article>
         <article class="publication under-review" id="full-order-dynamics">
